@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=500&lines=Building+web+systems+that+actually+help+people;Frontend+Developer+for+SatuAturan;PHP+%7C+Laravel+%7C+Next.js+%7C+Python" alt="Typing SVG" />
 </p>
 
-<img align="right" alt="Hanni Pham" width="220" src="https://media.giphy.com/media/NF2MJcsvuRcxIC57ei/giphy.gif" />
+<img align="right" alt="Hanni Pham" width="220" src="https://media.giphy.com/media/B3FXO4TxHOYfUWjJms/giphy.gif" />
 
 ### 🙋‍♂️ About Me
 
